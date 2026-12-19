@@ -1,128 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 202" width="1200" height="202" role="img" aria-label="DGC Core Tech Matrix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" role="img" aria-label="DGC Core Tech Matrix">
   <defs>
     <linearGradient id="tmBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0B1325"/>
-      <stop offset="100%" stop-color="#070B14"/>
+      <stop offset="0%" stop-color="#0C152B"/>
+      <stop offset="100%" stop-color="#070B15"/>
     </linearGradient>
     <linearGradient id="tmCyan" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00F0FF"/>
       <stop offset="100%" stop-color="#7B2FFF"/>
     </linearGradient>
     <linearGradient id="tmViolet" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7B2FFF"/>
+      <stop offset="0%" stop-color="#A855F7"/>
       <stop offset="100%" stop-color="#00F0FF"/>
     </linearGradient>
   </defs>
 
   <style>
-    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-    .hdr { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; }
-    .pill { font-size: 12px; font-weight: 600; fill: #E2E8F0; }
+    .hdr { font-size: 13px; font-weight: 800; letter-spacing: 0.9px; }
+    .pill { font-size: 12.6px; font-weight: 600; fill: #F1F5F9; }
   </style>
 
   <!-- PANEL 1: Languages & Runtimes -->
-  <g transform="translate(4, 6)">
-    <rect x="0" y="0" width="386" height="190" rx="12" fill="url(#tmBg)" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="1.2"/>
-    <rect x="18" y="0" width="110" height="2.4" rx="1.2" fill="url(#tmCyan)"/>
-    <text x="22" y="34" class="mono hdr" fill="#00F0FF">01 // LANGUAGES &amp; RUNTIMES</text>
-    <line x1="22" y1="48" x2="364" y2="48" stroke="#1E293B" stroke-width="1"/>
+  <g transform="translate(4, 4)">
+    <rect x="0" y="0" width="290" height="220" rx="12" fill="url(#tmBg)" stroke="#00F0FF" stroke-opacity="0.34" stroke-width="1.2"/>
+    <rect x="16" y="0" width="96" height="2.8" rx="1.4" fill="url(#tmCyan)"/>
+    <text x="16" y="34" class="sans hdr" fill="#7DD3FC">01 · LANGUAGES &amp; CORE</text>
+    <line x1="16" y1="48" x2="274" y2="48" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Row 1 -->
-    <rect x="22" y="64" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="38" cy="80" r="3.5" fill="#00F0FF"/>
-    <text x="52" y="84" class="sans pill">TypeScript</text>
+    <rect x="16" y="64" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="30" cy="83" r="3.8" fill="#00F0FF"/>
+    <text x="42" y="87.5" class="sans pill">TypeScript</text>
 
-    <rect x="200" y="64" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="216" cy="80" r="3.5" fill="#38BDF8"/>
-    <text x="230" y="84" class="sans pill">JavaScript</text>
+    <rect x="150" y="64" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="164" cy="83" r="3.8" fill="#38BDF8"/>
+    <text x="176" y="87.5" class="sans pill">JavaScript</text>
 
     <!-- Row 2 -->
-    <rect x="22" y="106" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="38" cy="122" r="3.5" fill="#A855F7"/>
-    <text x="52" y="126" class="sans pill">C# / .NET</text>
+    <rect x="16" y="112" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="30" cy="131" r="3.8" fill="#C084FC"/>
+    <text x="42" y="135.5" class="sans pill">C# / .NET</text>
 
-    <rect x="200" y="106" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="216" cy="122" r="3.5" fill="#00F0FF"/>
-    <text x="230" y="126" class="sans pill">PowerShell</text>
+    <rect x="150" y="112" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="164" cy="131" r="3.8" fill="#00F0FF"/>
+    <text x="176" y="135.5" class="sans pill">PowerShell</text>
 
     <!-- Row 3 -->
-    <rect x="22" y="148" width="164" height="32" rx="7" fill="#081C21" stroke="#00FF9C" stroke-opacity="0.35"/>
-    <circle cx="38" cy="164" r="3.5" fill="#00FF9C"/>
-    <text x="52" y="168" class="sans pill">Node.js</text>
+    <rect x="16" y="160" width="124" height="38" rx="8" fill="#082423" stroke="#00FF9C" stroke-opacity="0.42"/>
+    <circle cx="30" cy="179" r="3.8" fill="#00FF9C"/>
+    <text x="42" y="183.5" class="sans pill">Node.js</text>
 
-    <rect x="200" y="148" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="216" cy="164" r="3.5" fill="#C4B5FD"/>
-    <text x="230" y="168" class="sans pill">SQL / FTS5</text>
+    <rect x="150" y="160" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="164" cy="179" r="3.8" fill="#D8B4FE"/>
+    <text x="176" y="183.5" class="sans pill">SQL / FTS5</text>
   </g>
 
-  <!-- PANEL 2: Systems & Infrastructure -->
-  <g transform="translate(407, 6)">
-    <rect x="0" y="0" width="386" height="190" rx="12" fill="url(#tmBg)" stroke="#7B2FFF" stroke-opacity="0.34" stroke-width="1.2"/>
-    <rect x="18" y="0" width="110" height="2.4" rx="1.2" fill="url(#tmViolet)"/>
-    <text x="22" y="34" class="mono hdr" fill="#C4B5FD">02 // SYSTEMS &amp; NETOPS</text>
-    <line x1="22" y1="48" x2="364" y2="48" stroke="#1E293B" stroke-width="1"/>
+  <!-- PANEL 2: Systems & NetOps -->
+  <g transform="translate(305, 4)">
+    <rect x="0" y="0" width="290" height="220" rx="12" fill="url(#tmBg)" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="16" y="0" width="96" height="2.8" rx="1.4" fill="url(#tmViolet)"/>
+    <text x="16" y="34" class="sans hdr" fill="#E9D5FF">02 · SYSTEMS &amp; NETOPS</text>
+    <line x1="16" y1="48" x2="274" y2="48" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Row 1 -->
-    <rect x="22" y="64" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="38" cy="80" r="3.5" fill="#00F0FF"/>
-    <text x="52" y="84" class="sans pill">Windows CIM/WMI</text>
+    <rect x="16" y="64" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="30" cy="83" r="3.8" fill="#00F0FF"/>
+    <text x="42" y="87.5" class="sans pill">WMI / CIM</text>
 
-    <rect x="200" y="64" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="216" cy="80" r="3.5" fill="#A855F7"/>
-    <text x="230" y="84" class="sans pill">HW Telemetry</text>
+    <rect x="150" y="64" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="164" cy="83" r="3.8" fill="#C084FC"/>
+    <text x="176" y="87.5" class="sans pill">Telemetry</text>
 
     <!-- Row 2 -->
-    <rect x="22" y="106" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="38" cy="122" r="3.5" fill="#A855F7"/>
-    <text x="52" y="126" class="sans pill">NOC Monitoring</text>
+    <rect x="16" y="112" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="30" cy="131" r="3.8" fill="#C084FC"/>
+    <text x="42" y="135.5" class="sans pill">NOC Ops</text>
 
-    <rect x="200" y="106" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="216" cy="122" r="3.5" fill="#38BDF8"/>
-    <text x="230" y="126" class="sans pill">TCP/IP &amp; DNS</text>
+    <rect x="150" y="112" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="164" cy="131" r="3.8" fill="#38BDF8"/>
+    <text x="176" y="135.5" class="sans pill">TCP/IP &amp; DNS</text>
 
     <!-- Row 3 -->
-    <rect x="22" y="148" width="164" height="32" rx="7" fill="#081C21" stroke="#00FF9C" stroke-opacity="0.35"/>
-    <circle cx="38" cy="164" r="3.5" fill="#00FF9C"/>
-    <text x="52" y="168" class="sans pill">WinGet / DISM</text>
+    <rect x="16" y="160" width="124" height="38" rx="8" fill="#082423" stroke="#00FF9C" stroke-opacity="0.42"/>
+    <circle cx="30" cy="179" r="3.8" fill="#00FF9C"/>
+    <text x="42" y="183.5" class="sans pill">WinGet/DISM</text>
 
-    <rect x="200" y="148" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="216" cy="164" r="3.5" fill="#00F0FF"/>
-    <text x="230" y="168" class="sans pill">GitHub Actions</text>
+    <rect x="150" y="160" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="164" cy="179" r="3.8" fill="#00F0FF"/>
+    <text x="176" y="183.5" class="sans pill">GH Actions</text>
   </g>
 
-  <!-- PANEL 3: Interfaces, Data & AI -->
-  <g transform="translate(810, 6)">
-    <rect x="0" y="0" width="386" height="190" rx="12" fill="url(#tmBg)" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="1.2"/>
-    <rect x="18" y="0" width="110" height="2.4" rx="1.2" fill="url(#tmCyan)"/>
-    <text x="22" y="34" class="mono hdr" fill="#00F0FF">03 // UI, DATA &amp; AI INFRA</text>
-    <line x1="22" y1="48" x2="364" y2="48" stroke="#1E293B" stroke-width="1"/>
+  <!-- PANEL 3: UI, Data & AI Infra -->
+  <g transform="translate(606, 4)">
+    <rect x="0" y="0" width="290" height="220" rx="12" fill="url(#tmBg)" stroke="#00F0FF" stroke-opacity="0.34" stroke-width="1.2"/>
+    <rect x="16" y="0" width="96" height="2.8" rx="1.4" fill="url(#tmCyan)"/>
+    <text x="16" y="34" class="sans hdr" fill="#7DD3FC">03 · UI, DATA &amp; AI INFRA</text>
+    <line x1="16" y1="48" x2="274" y2="48" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Row 1 -->
-    <rect x="22" y="64" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="38" cy="80" r="3.5" fill="#00F0FF"/>
-    <text x="52" y="84" class="sans pill">React &amp; Vite</text>
+    <rect x="16" y="64" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="30" cy="83" r="3.8" fill="#00F0FF"/>
+    <text x="42" y="87.5" class="sans pill">React &amp; Vite</text>
 
-    <rect x="200" y="64" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="216" cy="80" r="3.5" fill="#38BDF8"/>
-    <text x="230" y="84" class="sans pill">Tailwind CSS</text>
+    <rect x="150" y="64" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="164" cy="83" r="3.8" fill="#38BDF8"/>
+    <text x="176" y="87.5" class="sans pill">Tailwind CSS</text>
 
     <!-- Row 2 -->
-    <rect x="22" y="106" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="38" cy="122" r="3.5" fill="#A855F7"/>
-    <text x="52" y="126" class="sans pill">MCP Servers</text>
+    <rect x="16" y="112" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="30" cy="131" r="3.8" fill="#C084FC"/>
+    <text x="42" y="135.5" class="sans pill">MCP Servers</text>
 
-    <rect x="200" y="106" width="164" height="32" rx="7" fill="#081C21" stroke="#00FF9C" stroke-opacity="0.35"/>
-    <circle cx="216" cy="122" r="3.5" fill="#00FF9C"/>
-    <text x="230" y="126" class="sans pill">Local-First AI</text>
+    <rect x="150" y="112" width="124" height="38" rx="8" fill="#082423" stroke="#00FF9C" stroke-opacity="0.42"/>
+    <circle cx="164" cy="131" r="3.8" fill="#00FF9C"/>
+    <text x="176" y="135.5" class="sans pill">Local-First AI</text>
 
     <!-- Row 3 -->
-    <rect x="22" y="148" width="164" height="32" rx="7" fill="#0B1A2E" stroke="#00F0FF" stroke-opacity="0.35"/>
-    <circle cx="38" cy="164" r="3.5" fill="#7DD3FC"/>
-    <text x="52" y="168" class="sans pill">SQLite Storage</text>
+    <rect x="16" y="160" width="124" height="38" rx="8" fill="#0B1E34" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <circle cx="30" cy="179" r="3.8" fill="#7DD3FC"/>
+    <text x="42" y="183.5" class="sans pill">SQLite</text>
 
-    <rect x="200" y="148" width="164" height="32" rx="7" fill="#131029" stroke="#7B2FFF" stroke-opacity="0.4"/>
-    <circle cx="216" cy="164" r="3.5" fill="#C4B5FD"/>
-    <text x="230" y="168" class="sans pill">REST &amp; Realtime</text>
+    <rect x="150" y="160" width="124" height="38" rx="8" fill="#181236" stroke="#A855F7" stroke-opacity="0.46"/>
+    <circle cx="164" cy="179" r="3.8" fill="#D8B4FE"/>
+    <text x="176" y="183.5" class="sans pill">Realtime UI</text>
   </g>
 </svg>

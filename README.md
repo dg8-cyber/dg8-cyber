@@ -8,16 +8,16 @@
 
 <br />
 
-<!-- QUICK NAVIGATION PILLS -->
+<!-- QUICK NAVIGATION PILLS (HIGH-CONTRAST OBSIDIAN NEON) -->
 <p align="center">
   <a href="https://github.com/dg8-cyber/DGC_RigPulse">
-    <img src="https://img.shields.io/badge/FLAGSHIP-DGC__RigPulse-00F0FF?style=for-the-badge&labelColor=0A1020&logo=windows&logoColor=00F0FF" alt="DGC_RigPulse" />
+    <img src="https://img.shields.io/badge/FLAGSHIP-DGC__RigPulse-0E7490?style=for-the-badge&labelColor=0A1020&logo=windows&logoColor=00F0FF" alt="DGC_RigPulse" />
   </a>
   <a href="https://github.com/dg8-cyber?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-7B2FFF?style=for-the-badge&labelColor=0A1020&logo=github&logoColor=FFFFFF" alt="Public Repositories" />
+    <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-6D28D9?style=for-the-badge&labelColor=0A1020&logo=github&logoColor=FFFFFF" alt="Public Repositories" />
   </a>
   <a href="https://github.com/dg8-cyber">
-    <img src="https://img.shields.io/badge/NODE-DG8--CYBER-00FF9C?style=for-the-badge&labelColor=0A1020&logo=gnubash&logoColor=00FF9C" alt="dg8-cyber" />
+    <img src="https://img.shields.io/badge/NODE-DG8--CYBER-047857?style=for-the-badge&labelColor=0A1020&logo=gnubash&logoColor=00FF9C" alt="dg8-cyber" />
   </a>
 </p>
 
