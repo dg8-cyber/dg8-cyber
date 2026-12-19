@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366" role="img" aria-label="DGC Engineering Focus Matrix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" width="840" height="388" role="img" aria-label="DGC Engineering Focus Matrix">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0C152B"/>
+      <stop offset="0%" stop-color="#0D162E"/>
       <stop offset="100%" stop-color="#070B15"/>
     </linearGradient>
     <linearGradient id="topCyan" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -16,22 +16,22 @@
 
   <style>
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-    .title { font-size: 17.5px; font-weight: 700; fill: #FFFFFF; }
-    .desc { font-size: 13.8px; fill: #CBD5E1; }
-    .code { font-size: 12.5px; font-weight: 800; letter-spacing: 0.9px; }
-    .tag { font-size: 11.8px; font-weight: 700; letter-spacing: 0.6px; }
+    .title { font-size: 19.5px; font-weight: 800; fill: #FFFFFF; }
+    .desc { font-size: 15px; font-weight: 500; fill: #E2E8F0; }
+    .code { font-size: 13px; font-weight: 800; letter-spacing: 0.7px; }
+    .tag { font-size: 13px; font-weight: 700; letter-spacing: 0.5px; }
     .barPulse1 { animation: glowBar 4s ease-in-out infinite; }
     .barPulse2 { animation: glowBar 4s ease-in-out 1s infinite; }
     .barPulse3 { animation: glowBar 4s ease-in-out 2s infinite; }
     .barPulse4 { animation: glowBar 4s ease-in-out 3s infinite; }
-    @keyframes glowBar { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    @keyframes glowBar { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
   </style>
 
   <!-- CARD 1: Windows & Hardware -->
   <g transform="translate(4, 4)">
-    <rect x="0" y="0" width="438" height="172" rx="12" fill="url(#cardBg)" stroke="#00F0FF" stroke-opacity="0.34" stroke-width="1.3"/>
-    <rect class="barPulse1" x="20" y="0" width="120" height="3" rx="1.5" fill="url(#topCyan)"/>
-    <g transform="translate(22, 22)" fill="none" stroke="#00F0FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="409" height="182" rx="12" fill="url(#cardBg)" stroke="#00F0FF" stroke-opacity="0.38" stroke-width="1.3"/>
+    <rect class="barPulse1" x="20" y="0" width="124" height="3.2" rx="1.6" fill="url(#topCyan)"/>
+    <g transform="translate(20, 22)" fill="none" stroke="#00F0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="5" y="5" width="18" height="18" rx="3"/>
       <rect x="10" y="10" width="8" height="8" rx="1" fill="#00F0FF" fill-opacity="0.22"/>
       <line x1="10" y1="1" x2="10" y2="5"/><line x1="18" y1="1" x2="18" y2="5"/>
@@ -39,84 +39,84 @@
       <line x1="1" y1="10" x2="5" y2="10"/><line x1="1" y1="18" x2="5" y2="18"/>
       <line x1="23" y1="10" x2="27" y2="10"/><line x1="23" y1="18" x2="27" y2="18"/>
     </g>
-    <text x="64" y="42" class="sans title">Windows &amp; Hardware</text>
-    <rect x="342" y="22" width="76" height="24" rx="6" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.45"/>
-    <text x="380" y="38.5" text-anchor="middle" class="sans code" fill="#7DD3FC">SYS · 01</text>
+    <text x="60" y="43" class="sans title">Windows &amp; Hardware</text>
+    <rect x="312" y="21" width="79" height="27" rx="7" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.5"/>
+    <text x="351.5" y="39" text-anchor="middle" class="sans code" fill="#BAE6FD">SYS · 01</text>
 
-    <text x="22" y="78" class="sans desc">WMI/CIM hardware telemetry, NVMe SMART</text>
-    <text x="22" y="100" class="sans desc">health, WHQL auditing &amp; safe optimization.</text>
+    <text x="20" y="82" class="sans desc">WMI/CIM hardware telemetry, NVMe SMART</text>
+    <text x="20" y="106" class="sans desc">health, WHQL auditing &amp; safe optimization.</text>
 
-    <rect x="22" y="122" width="132" height="30" rx="7" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.42"/>
-    <text x="88" y="141.5" text-anchor="middle" class="sans tag" fill="#BAE6FD">ZERO RING-0</text>
-    <rect x="164" y="122" width="142" height="30" rx="7" fill="#181236" stroke="#A855F7" stroke-opacity="0.48"/>
-    <text x="235" y="141.5" text-anchor="middle" class="sans tag" fill="#E9D5FF">HW TELEMETRY</text>
+    <rect x="20" y="128" width="144" height="34" rx="8" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.48"/>
+    <text x="92" y="149.5" text-anchor="middle" class="sans tag" fill="#E0F2FE">ZERO RING-0</text>
+    <rect x="174" y="128" width="156" height="34" rx="8" fill="#1A133B" stroke="#A855F7" stroke-opacity="0.52"/>
+    <text x="252" y="149.5" text-anchor="middle" class="sans tag" fill="#F3E8FF">HW TELEMETRY</text>
   </g>
 
   <!-- CARD 2: Network Operations -->
-  <g transform="translate(458, 4)">
-    <rect x="0" y="0" width="438" height="172" rx="12" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.3"/>
-    <rect class="barPulse2" x="20" y="0" width="120" height="3" rx="1.5" fill="url(#topViolet)"/>
-    <g transform="translate(22, 22)" fill="none" stroke="#C084FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(427, 4)">
+    <rect x="0" y="0" width="409" height="182" rx="12" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1.3"/>
+    <rect class="barPulse2" x="20" y="0" width="124" height="3.2" rx="1.6" fill="url(#topViolet)"/>
+    <g transform="translate(20, 22)" fill="none" stroke="#C084FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="14" cy="5.5" r="3.5" fill="#7B2FFF" fill-opacity="0.3"/>
       <circle cx="5.5" cy="22" r="3.5" fill="#00F0FF" fill-opacity="0.25"/>
       <circle cx="22.5" cy="22" r="3.5" fill="#00F0FF" fill-opacity="0.25"/>
       <line x1="12" y1="8.5" x2="7.5" y2="19"/><line x1="16" y1="8.5" x2="20.5" y2="19"/>
       <line x1="9" y1="22" x2="19" y2="22" stroke="#00F0FF"/>
     </g>
-    <text x="64" y="42" class="sans title">Network Operations</text>
-    <rect x="338" y="22" width="80" height="24" rx="6" fill="#1A1238" stroke="#A855F7" stroke-opacity="0.5"/>
-    <text x="378" y="38.5" text-anchor="middle" class="sans code" fill="#E9D5FF">NOC · 02</text>
+    <text x="60" y="43" class="sans title">Network Operations</text>
+    <rect x="308" y="21" width="83" height="27" rx="7" fill="#1C133D" stroke="#A855F7" stroke-opacity="0.55"/>
+    <text x="349.5" y="39" text-anchor="middle" class="sans code" fill="#F3E8FF">NOC · 02</text>
 
-    <text x="22" y="78" class="sans desc">Read-only NOC visibility, live topology</text>
-    <text x="22" y="100" class="sans desc">mapping, DNS probes &amp; latency diagnostics.</text>
+    <text x="20" y="82" class="sans desc">Read-only NOC visibility, live topology</text>
+    <text x="20" y="106" class="sans desc">mapping, DNS probes &amp; latency diagnostics.</text>
 
-    <rect x="22" y="122" width="128" height="30" rx="7" fill="#181236" stroke="#A855F7" stroke-opacity="0.48"/>
-    <text x="86" y="141.5" text-anchor="middle" class="sans tag" fill="#E9D5FF">READ-ONLY</text>
-    <rect x="160" y="122" width="148" height="30" rx="7" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.42"/>
-    <text x="234" y="141.5" text-anchor="middle" class="sans tag" fill="#BAE6FD">LIVE TOPOLOGY</text>
+    <rect x="20" y="128" width="138" height="34" rx="8" fill="#1A133B" stroke="#A855F7" stroke-opacity="0.52"/>
+    <text x="89" y="149.5" text-anchor="middle" class="sans tag" fill="#F3E8FF">READ-ONLY</text>
+    <rect x="168" y="128" width="162" height="34" rx="8" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.48"/>
+    <text x="249" y="149.5" text-anchor="middle" class="sans tag" fill="#E0F2FE">LIVE TOPOLOGY</text>
   </g>
 
   <!-- CARD 3: AI & Agent Infra -->
-  <g transform="translate(4, 190)">
-    <rect x="0" y="0" width="438" height="172" rx="12" fill="url(#cardBg)" stroke="#00F0FF" stroke-opacity="0.34" stroke-width="1.3"/>
-    <rect class="barPulse3" x="20" y="0" width="120" height="3" rx="1.5" fill="url(#topCyan)"/>
-    <g transform="translate(22, 22)" fill="none" stroke="#00F0FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(4, 202)">
+    <rect x="0" y="0" width="409" height="182" rx="12" fill="url(#cardBg)" stroke="#00F0FF" stroke-opacity="0.38" stroke-width="1.3"/>
+    <rect class="barPulse3" x="20" y="0" width="124" height="3.2" rx="1.6" fill="url(#topCyan)"/>
+    <g transform="translate(20, 22)" fill="none" stroke="#00F0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <polygon points="14,1.5 25.5,8 25.5,20 14,26.5 2.5,20 2.5,8" fill="#00F0FF" fill-opacity="0.1"/>
       <circle cx="14" cy="14" r="3.8" stroke="#C084FC" fill="#7B2FFF" fill-opacity="0.4"/>
       <line x1="14" y1="1.5" x2="14" y2="10"/><line x1="25.5" y1="20" x2="17.5" y2="16"/>
       <line x1="2.5" y1="20" x2="10.5" y2="16"/>
     </g>
-    <text x="64" y="42" class="sans title">AI &amp; Agent Infra</text>
-    <rect x="348" y="22" width="70" height="24" rx="6" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.45"/>
-    <text x="383" y="38.5" text-anchor="middle" class="sans code" fill="#7DD3FC">AI · 03</text>
+    <text x="60" y="43" class="sans title">AI &amp; Agent Infra</text>
+    <rect x="319" y="21" width="72" height="27" rx="7" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.5"/>
+    <text x="355" y="39" text-anchor="middle" class="sans code" fill="#BAE6FD">AI · 03</text>
 
-    <text x="22" y="78" class="sans desc">Local-first memory engines, MCP servers,</text>
-    <text x="22" y="100" class="sans desc">lifecycle hooks &amp; deterministic dev tooling.</text>
+    <text x="20" y="82" class="sans desc">Local-first memory engines, MCP servers,</text>
+    <text x="20" y="106" class="sans desc">lifecycle hooks &amp; deterministic tooling.</text>
 
-    <rect x="22" y="122" width="122" height="30" rx="7" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.42"/>
-    <text x="83" y="141.5" text-anchor="middle" class="sans tag" fill="#BAE6FD">MCP TOOLS</text>
-    <rect x="154" y="122" width="144" height="30" rx="7" fill="#181236" stroke="#A855F7" stroke-opacity="0.48"/>
-    <text x="226" y="141.5" text-anchor="middle" class="sans tag" fill="#E9D5FF">SQLITE / FTS5</text>
+    <rect x="20" y="128" width="134" height="34" rx="8" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.48"/>
+    <text x="87" y="149.5" text-anchor="middle" class="sans tag" fill="#E0F2FE">MCP TOOLS</text>
+    <rect x="164" y="128" width="154" height="34" rx="8" fill="#1A133B" stroke="#A855F7" stroke-opacity="0.52"/>
+    <text x="241" y="149.5" text-anchor="middle" class="sans tag" fill="#F3E8FF">SQLITE / FTS5</text>
   </g>
 
   <!-- CARD 4: Zero-Bloat Ethos -->
-  <g transform="translate(458, 190)">
-    <rect x="0" y="0" width="438" height="172" rx="12" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.3"/>
-    <rect class="barPulse4" x="20" y="0" width="120" height="3" rx="1.5" fill="url(#topViolet)"/>
-    <g transform="translate(22, 22)" fill="none" stroke="#C084FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(427, 202)">
+    <rect x="0" y="0" width="409" height="182" rx="12" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1.3"/>
+    <rect class="barPulse4" x="20" y="0" width="124" height="3.2" rx="1.6" fill="url(#topViolet)"/>
+    <g transform="translate(20, 22)" fill="none" stroke="#C084FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M14 1.5 L24.5 6 V14 C24.5 20.2 20 24.5 14 26.5 C8 24.5 3.5 20.2 3.5 14 V6 Z" fill="#7B2FFF" fill-opacity="0.16"/>
-      <polyline points="9.5,14.5 12.8,17.8 19.2,10.8" stroke="#00F0FF" stroke-width="2.1"/>
+      <polyline points="9.5,14.5 12.8,17.8 19.2,10.8" stroke="#00F0FF" stroke-width="2.2"/>
     </g>
-    <text x="64" y="42" class="sans title">Zero-Bloat Ethos</text>
-    <rect x="326" y="22" width="92" height="24" rx="6" fill="#1A1238" stroke="#A855F7" stroke-opacity="0.5"/>
-    <text x="372" y="38.5" text-anchor="middle" class="sans code" fill="#E9D5FF">ETHOS · 04</text>
+    <text x="60" y="43" class="sans title">Zero-Bloat Ethos</text>
+    <rect x="296" y="21" width="95" height="27" rx="7" fill="#1C133D" stroke="#A855F7" stroke-opacity="0.55"/>
+    <text x="343.5" y="39" text-anchor="middle" class="sans code" fill="#F3E8FF">ETHOS · 04</text>
 
-    <text x="22" y="78" class="sans desc">Local-first architecture with dry-run</text>
-    <text x="22" y="100" class="sans desc">previews, SHA-256 integrity &amp; zero snake oil.</text>
+    <text x="20" y="82" class="sans desc">Local-first architecture with dry-run</text>
+    <text x="20" y="106" class="sans desc">previews, SHA-256 checks &amp; zero snake oil.</text>
 
-    <rect x="22" y="122" width="134" height="30" rx="7" fill="#082423" stroke="#00FF9C" stroke-opacity="0.45"/>
-    <text x="89" y="141.5" text-anchor="middle" class="sans tag" fill="#A7F3D0">LOCAL-FIRST</text>
-    <rect x="166" y="122" width="160" height="30" rx="7" fill="#0A1E33" stroke="#00F0FF" stroke-opacity="0.42"/>
-    <text x="246" y="141.5" text-anchor="middle" class="sans tag" fill="#BAE6FD">SHA-256 VERIFIED</text>
+    <rect x="20" y="128" width="144" height="34" rx="8" fill="#082624" stroke="#00FF9C" stroke-opacity="0.52"/>
+    <text x="92" y="149.5" text-anchor="middle" class="sans tag" fill="#D1FAE5">LOCAL-FIRST</text>
+    <rect x="174" y="128" width="174" height="34" rx="8" fill="#0A2138" stroke="#00F0FF" stroke-opacity="0.48"/>
+    <text x="261" y="149.5" text-anchor="middle" class="sans tag" fill="#E0F2FE">SHA-256 VERIFIED</text>
   </g>
 </svg>
