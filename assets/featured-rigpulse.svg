@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="DGC_RigPulse Featured Project Card">
+  <defs>
+    <linearGradient id="fpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091124"/>
+      <stop offset="55%" stop-color="#0A0E1E"/>
+      <stop offset="100%" stop-color="#120B26"/>
+    </linearGradient>
+    <linearGradient id="fpBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#7B2FFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7B2FFF" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7B2FFF" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="waveArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fpGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="miniGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00F0FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .waveAnim { stroke-dasharray: 420; animation: drawWave 4.5s ease-in-out infinite; }
+    .dotPulse { animation: dp 2s ease-in-out infinite; }
+    .bar1 { animation: b1 3.6s ease-in-out infinite; }
+    .bar2 { animation: b2 4.2s ease-in-out infinite; }
+    .bar3 { animation: b3 3.1s ease-in-out infinite; }
+    @keyframes drawWave {
+      0% { stroke-dashoffset: 420; opacity: 0.45; }
+      50% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -420; opacity: 0.45; }
+    }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes b1 { 0%, 100% { width: 118px; } 50% { width: 146px; } }
+    @keyframes b2 { 0%, 100% { width: 148px; } 50% { width: 122px; } }
+    @keyframes b3 { 0%, 100% { width: 164px; } 50% { width: 174px; } }
+  </style>
+
+  <!-- Main Card Chassis -->
+  <rect x="3" y="3" width="1194" height="252" rx="14" fill="url(#fpBg)" stroke="url(#fpBorder)" stroke-width="1.4"/>
+  <rect x="3" y="3" width="1194" height="252" rx="14" fill="url(#miniGrid)"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 20 3 L 3 3 L 3 20" fill="none" stroke="#00F0FF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 1180 3 L 1197 3 L 1197 20" fill="none" stroke="#7B2FFF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 20 255 L 3 255 L 3 238" fill="none" stroke="#00F0FF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 1180 255 L 1197 255 L 1197 238" fill="none" stroke="#7B2FFF" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Left Content Area -->
+  <g transform="translate(36, 30)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="332" height="26" rx="13" fill="#091E2F" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="dotPulse" cx="16" cy="13" r="4" fill="#00FF9C" filter="url(#fpGlow)"/>
+    <text x="30" y="17" class="mono" font-size="11.2" font-weight="700" letter-spacing="1.1" fill="#7DD3FC">PUBLIC FLAGSHIP · WINDOWS 10/11 · TS</text>
+
+    <!-- Title -->
+    <text x="0" y="72" class="sans" font-size="34" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">DGC_RigPulse</text>
+
+    <!-- Description -->
+    <text x="0" y="106" class="sans" font-size="14.5" fill="#CBD5E1">Local-only Windows performance optimizer, real-time hardware telemetry studio,</text>
+    <text x="0" y="128" class="sans" font-size="14.5" fill="#CBD5E1">dry-run deep cleaner, and WHQL driver health center — zero Ring-0, zero snake oil.</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 152)" class="mono" font-size="11" font-weight="600" letter-spacing="0.8">
+      <rect x="0" y="0" width="122" height="28" rx="6" fill="#0B192B" stroke="#00F0FF" stroke-opacity="0.4"/>
+      <text x="61" y="18" text-anchor="middle" fill="#00F0FF">ZERO RING-0</text>
+
+      <rect x="132" y="0" width="144" height="28" rx="6" fill="#15102C" stroke="#7B2FFF" stroke-opacity="0.5"/>
+      <text x="204" y="18" text-anchor="middle" fill="#C4B5FD">ZERO TELEMETRY</text>
+
+      <rect x="286" y="0" width="146" height="28" rx="6" fill="#081C21" stroke="#00FF9C" stroke-opacity="0.42"/>
+      <text x="359" y="18" text-anchor="middle" fill="#6EE7B7">~21 KB LAUNCHER</text>
+
+      <rect x="442" y="0" width="150" height="28" rx="6" fill="#0B192B" stroke="#00F0FF" stroke-opacity="0.4"/>
+      <text x="517" y="18" text-anchor="middle" fill="#7DD3FC">SHA-256 UPDATES</text>
+    </g>
+  </g>
+
+  <!-- Right Live Telemetry HUD Mockup Panel -->
+  <g transform="translate(736, 26)">
+    <rect x="0" y="0" width="428" height="206" rx="11" fill="#060A14" stroke="#00F0FF" stroke-opacity="0.32" stroke-width="1.1"/>
+
+    <!-- Panel Top Bar -->
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#00F0FF">LIVE TELEMETRY // PREVIEW</text>
+    <circle class="dotPulse" cx="404" cy="21" r="4" fill="#00FF9C"/>
+    <line x1="16" y1="36" x2="412" y2="36" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Animated Waveform Graph -->
+    <g transform="translate(18, 46)">
+      <line x1="0" y1="20" x2="392" y2="20" stroke="#1E293B" stroke-dasharray="3 4" stroke-width="0.9"/>
+      <line x1="0" y1="45" x2="392" y2="45" stroke="#1E293B" stroke-dasharray="3 4" stroke-width="0.9"/>
+      <path d="M 0 54 L 26 48 L 52 50 L 78 34 L 106 42 L 136 22 L 168 35 L 200 18 L 234 28 L 268 14 L 302 26 L 336 16 L 368 22 L 392 12 L 392 64 L 0 64 Z" fill="url(#waveArea)"/>
+      <path d="M 0 54 L 26 48 L 52 50 L 78 34 L 106 42 L 136 22 L 168 35 L 200 18 L 234 28 L 268 14 L 302 26 L 336 16 L 368 22 L 392 12" fill="none" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.8"/>
+      <path class="waveAnim" d="M 0 54 L 26 48 L 52 50 L 78 34 L 106 42 L 136 22 L 168 35 L 200 18 L 234 28 L 268 14 L 302 26 L 336 16 L 368 22 L 392 12" fill="none" stroke="url(#waveCyan)" stroke-width="2.4" stroke-linecap="round" filter="url(#fpGlow)"/>
+    </g>
+
+    <!-- Metric Bars -->
+    <g transform="translate(18, 122)" class="mono" font-size="10.5">
+      <text x="0" y="10" fill="#94A3B8">CPU / CIM</text>
+      <rect x="82" y="2" width="184" height="8" rx="4" fill="#111C33"/>
+      <rect class="bar1" x="82" y="2" width="132" height="8" rx="4" fill="#00F0FF"/>
+
+      <text x="0" y="30" fill="#94A3B8">GPU VRAM</text>
+      <rect x="82" y="22" width="184" height="8" rx="4" fill="#111C33"/>
+      <rect class="bar2" x="82" y="22" width="144" height="8" rx="4" fill="#7B2FFF"/>
+
+      <text x="0" y="50" fill="#94A3B8">NVMe SMART</text>
+      <rect x="82" y="42" width="184" height="8" rx="4" fill="#111C33"/>
+      <rect class="bar3" x="82" y="42" width="170" height="8" rx="4" fill="#00FF9C"/>
+
+      <!-- CTA Button -->
+      <rect x="280" y="6" width="112" height="44" rx="8" fill="url(#ctaGrad)" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="1.2"/>
+      <text x="336" y="25" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">OPEN REPO</text>
+      <text x="336" y="41" text-anchor="middle" font-size="10" fill="#00F0FF">dg8-cyber →</text>
+    </g>
+  </g>
+</svg>

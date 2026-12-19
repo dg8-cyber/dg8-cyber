@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Declan DGC Futuristic Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#080D1B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="horizonBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#7B2FFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7B2FFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="horizonHalo" cx="50%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#7B2FFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="1196" height="128" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .beacon { animation: pulseB 3s ease-in-out infinite; }
+    @keyframes pulseB {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="2" y="2" width="1196" height="128" rx="12" fill="url(#fBg)"/>
+    <rect x="2" y="2" width="1196" height="128" rx="12" fill="url(#horizonHalo)"/>
+
+    <!-- Subtle Perspective Cyber-Grid Floor -->
+    <g stroke="#00F0FF" stroke-opacity="0.12" stroke-width="1">
+      <line x1="0" y1="54" x2="1200" y2="54"/>
+      <line x1="0" y1="74" x2="1200" y2="74"/>
+      <line x1="0" y1="98" x2="1200" y2="98"/>
+      <line x1="0" y1="124" x2="1200" y2="124"/>
+      <line x1="600" y1="28" x2="40" y2="132"/>
+      <line x1="600" y1="28" x2="220" y2="132"/>
+      <line x1="600" y1="28" x2="400" y2="132"/>
+      <line x1="600" y1="28" x2="600" y2="132"/>
+      <line x1="600" y1="28" x2="800" y2="132"/>
+      <line x1="600" y1="28" x2="980" y2="132"/>
+      <line x1="600" y1="28" x2="1160" y2="132"/>
+    </g>
+
+    <!-- Glowing Horizon Beam -->
+    <rect class="beacon" x="40" y="27" width="1120" height="2" fill="url(#horizonBeam)" filter="url(#fGlow)"/>
+    <circle class="beacon" cx="600" cy="28" r="4" fill="#FFFFFF" filter="url(#fGlow)"/>
+
+    <!-- Center Typography -->
+    <text x="600" y="76" text-anchor="middle" class="sans" font-size="16" font-weight="800" letter-spacing="3.2" fill="#E6F1FF">DECLAN // DGC</text>
+    <text x="600" y="102" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.8" fill="#8B9BB4">ENGINEERED FOR SPEED, CLARITY &amp; ZERO BLOAT  ·  GITHUB.COM/DG8-CYBER</text>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="128" rx="12" fill="none" stroke="#00F0FF" stroke-opacity="0.22" stroke-width="1"/>
+</svg>
