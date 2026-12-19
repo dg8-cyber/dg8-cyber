@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="DGC Logo (Transparent Dark Mode)">
+  <g transform="translate(266 256) scale(1.35) translate(-256 -256)">
+    <!-- Left Chamfered White Blade -->
+    <path d="M 128 128 H 140 L 180 178 V 334 L 140 384 H 128 Z" fill="#FFFFFF"/>
+    <!-- Right Sweeping Cyber Cyan Arc -->
+    <path d="M 180 128 H 256 A 128 128 0 0 1 256 384 H 180 L 220 334 H 256 A 78 78 0 0 0 256 178 H 220 Z" fill="#00E5FF"/>
+  </g>
+</svg>

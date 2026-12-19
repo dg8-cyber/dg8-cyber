@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DGC Favicon">
+  <rect width="64" height="64" rx="14" fill="#070B12"/>
+  <g transform="translate(33.2 32) scale(0.165) translate(-256 -256)">
+    <path d="M 128 128 H 140 L 180 178 V 334 L 140 384 H 128 Z" fill="#FFFFFF"/>
+    <path d="M 180 128 H 256 A 128 128 0 0 1 256 384 H 180 L 220 334 H 256 A 78 78 0 0 0 256 178 H 220 Z" fill="#00E5FF"/>
+  </g>
+</svg>
